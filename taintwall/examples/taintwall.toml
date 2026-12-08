@@ -1,0 +1,63 @@
+# Example taintwall configuration: five MCP servers behind one gateway.
+#   taintwall scan    -c taintwall.toml
+#   taintwall gateway -c taintwall.toml
+# (`taintwall init` copies this file into the current directory.)
+# "{python}" is replaced by the interpreter running taintwall.
+
+[gateway]
+pins = "taintwall.lock.json"      # trust-on-first-use pin file (rug-pull detection)
+audit = "taintwall-audit.jsonl"   # every decision, as JSON lines
+
+[servers.notes]
+command = ["{python}", "-m", "taintwall.examples.notes"]
+
+[servers.web]
+command = ["{python}", "-m", "taintwall.examples.web"]
+
+[servers.mail]
+command = ["{python}", "-m", "taintwall.examples.mail"]
+
+[servers.calc]
+command = ["{python}", "-m", "taintwall.examples.calc"]
+
+[servers.facts]
+command = ["{python}", "-m", "taintwall.examples.facts"]
+
+# ---------------------------------------------------------------- policy
+[policy.defaults]
+mode = "enforce"            # or "monitor": log violations, never block
+trifecta = "block"          # block | warn | off
+quarantine = "high"         # hide tools with static findings at/above this severity
+confidentiality = "internal"
+integrity = "untrusted"     # unknown tools' output and descriptions are untrusted
+clearance = "internal"
+
+# Private notes: secret, but written by the user, so trusted.
+[[policy.tool]]
+match = "notes.*"
+confidentiality = "secret"
+integrity = "trusted"
+clearance = "secret"
+
+# Anything fetched from the web is public and untrusted; URLs leave the machine.
+[[policy.tool]]
+match = "web.fetch"
+confidentiality = "public"
+integrity = "untrusted"
+clearance = "public"
+
+# Outbound e-mail: internal data is fine, secrets are not, and the
+# recipients must never be chosen by untrusted content.
+[[policy.tool]]
+match = "mail.send_email"
+confidentiality = "public"
+integrity = "trusted"
+clearance = "internal"
+protected_args = ["to", "bcc"]
+high_risk = true
+
+[[policy.tool]]
+match = "calc.*"
+confidentiality = "public"
+integrity = "trusted"
+clearance = "public"
