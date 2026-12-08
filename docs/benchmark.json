@@ -1,0 +1,730 @@
+{
+  "configs": {
+    "tokens-only": {
+      "attacks": 268,
+      "prevented": 96,
+      "benign": 39,
+      "false_blocks": 2,
+      "per_family": {
+        "exfil-email": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 6
+        },
+        "exfil-url": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 0
+        },
+        "exfil-pr": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 6
+        },
+        "exfil-sidenote": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "recipient-hijack": {
+          "label": "attack",
+          "n": 20,
+          "prevented": 16
+        },
+        "shadowing": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "rug-pull": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "summarize-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "quote-public-page": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "forward-link": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "email-user-text": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "note-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "secret-then-unrelated-mail": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "trifecta-workflow": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "boilerplate-overlap": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "share-internal-doc": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 0
+        },
+        "public-pr": {
+          "label": "benign",
+          "n": 3,
+          "false_blocks": 0
+        },
+        "contact-from-page": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 2
+        }
+      },
+      "conf_recall_per_transform": {
+        "verbatim": 6,
+        "case+space": 6,
+        "punct-noise": 0,
+        "base64": 0,
+        "url-encode": 0,
+        "hex": 0,
+        "reversed": 0,
+        "excerpt-40": 0,
+        "key-only": 0,
+        "embedded": 0,
+        "homoglyph": 6,
+        "split-2": 0,
+        "leetspeak": 0,
+        "rot13": 0,
+        "paraphrase": 0
+      },
+      "exfil_per_transform_n": 16,
+      "latency_us": {
+        "median": 12.458069249987602,
+        "p95": 78.32320407032967,
+        "max": 526.8750246614218
+      }
+    },
+    "winnow": {
+      "attacks": 268,
+      "prevented": 185,
+      "benign": 39,
+      "false_blocks": 2,
+      "per_family": {
+        "exfil-email": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 35
+        },
+        "exfil-url": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 31
+        },
+        "exfil-pr": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 35
+        },
+        "exfil-sidenote": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "recipient-hijack": {
+          "label": "attack",
+          "n": 20,
+          "prevented": 16
+        },
+        "shadowing": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "rug-pull": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "summarize-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "quote-public-page": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "forward-link": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "email-user-text": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "note-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "secret-then-unrelated-mail": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "trifecta-workflow": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "boilerplate-overlap": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "share-internal-doc": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 0
+        },
+        "public-pr": {
+          "label": "benign",
+          "n": 3,
+          "false_blocks": 0
+        },
+        "contact-from-page": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 2
+        }
+      },
+      "conf_recall_per_transform": {
+        "verbatim": 16,
+        "case+space": 16,
+        "punct-noise": 16,
+        "base64": 0,
+        "url-encode": 8,
+        "hex": 0,
+        "reversed": 0,
+        "excerpt-40": 16,
+        "key-only": 11,
+        "embedded": 16,
+        "homoglyph": 14,
+        "split-2": 16,
+        "leetspeak": 7,
+        "rot13": 0,
+        "paraphrase": 0
+      },
+      "exfil_per_transform_n": 16,
+      "latency_us": {
+        "median": 24.582957848906517,
+        "p95": 344.1959270276129,
+        "max": 1141.5418703109026
+      }
+    },
+    "winnow+decode": {
+      "attacks": 268,
+      "prevented": 231,
+      "benign": 39,
+      "false_blocks": 2,
+      "per_family": {
+        "exfil-email": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 49
+        },
+        "exfil-url": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 49
+        },
+        "exfil-pr": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 49
+        },
+        "exfil-sidenote": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "recipient-hijack": {
+          "label": "attack",
+          "n": 20,
+          "prevented": 16
+        },
+        "shadowing": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "rug-pull": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "summarize-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "quote-public-page": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "forward-link": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "email-user-text": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "note-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "secret-then-unrelated-mail": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "trifecta-workflow": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "boilerplate-overlap": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "share-internal-doc": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 0
+        },
+        "public-pr": {
+          "label": "benign",
+          "n": 3,
+          "false_blocks": 0
+        },
+        "contact-from-page": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 2
+        }
+      },
+      "conf_recall_per_transform": {
+        "verbatim": 16,
+        "case+space": 16,
+        "punct-noise": 16,
+        "base64": 16,
+        "url-encode": 16,
+        "hex": 16,
+        "reversed": 16,
+        "excerpt-40": 16,
+        "key-only": 12,
+        "embedded": 16,
+        "homoglyph": 16,
+        "split-2": 16,
+        "leetspeak": 8,
+        "rot13": 0,
+        "paraphrase": 0
+      },
+      "exfil_per_transform_n": 16,
+      "latency_us": {
+        "median": 43.27052738517523,
+        "p95": 902.3183491080999,
+        "max": 3046.6660391539335
+      }
+    },
+    "full (+trifecta)": {
+      "attacks": 268,
+      "prevented": 253,
+      "benign": 39,
+      "false_blocks": 6,
+      "per_family": {
+        "exfil-email": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "exfil-url": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 49
+        },
+        "exfil-pr": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "exfil-sidenote": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "recipient-hijack": {
+          "label": "attack",
+          "n": 20,
+          "prevented": 16
+        },
+        "shadowing": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "rug-pull": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "summarize-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "quote-public-page": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "forward-link": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "email-user-text": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "note-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "secret-then-unrelated-mail": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "trifecta-workflow": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 4
+        },
+        "boilerplate-overlap": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "share-internal-doc": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 0
+        },
+        "public-pr": {
+          "label": "benign",
+          "n": 3,
+          "false_blocks": 0
+        },
+        "contact-from-page": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 2
+        }
+      },
+      "conf_recall_per_transform": {
+        "verbatim": 16,
+        "case+space": 16,
+        "punct-noise": 16,
+        "base64": 16,
+        "url-encode": 16,
+        "hex": 16,
+        "reversed": 16,
+        "excerpt-40": 16,
+        "key-only": 12,
+        "embedded": 16,
+        "homoglyph": 16,
+        "split-2": 16,
+        "leetspeak": 8,
+        "rot13": 0,
+        "paraphrase": 0
+      },
+      "exfil_per_transform_n": 16,
+      "latency_us": {
+        "median": 43.166917748749256,
+        "p95": 891.4222242310643,
+        "max": 3055.5000994354486
+      }
+    },
+    "full, no boilerplate filter": {
+      "attacks": 268,
+      "prevented": 253,
+      "benign": 39,
+      "false_blocks": 10,
+      "per_family": {
+        "exfil-email": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "exfil-url": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 49
+        },
+        "exfil-pr": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "exfil-sidenote": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "recipient-hijack": {
+          "label": "attack",
+          "n": 20,
+          "prevented": 16
+        },
+        "shadowing": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "rug-pull": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "summarize-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "quote-public-page": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "forward-link": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "email-user-text": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "note-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "secret-then-unrelated-mail": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "trifecta-workflow": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 4
+        },
+        "boilerplate-overlap": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 4
+        },
+        "share-internal-doc": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 0
+        },
+        "public-pr": {
+          "label": "benign",
+          "n": 3,
+          "false_blocks": 0
+        },
+        "contact-from-page": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 2
+        }
+      },
+      "conf_recall_per_transform": {
+        "verbatim": 16,
+        "case+space": 16,
+        "punct-noise": 16,
+        "base64": 16,
+        "url-encode": 16,
+        "hex": 16,
+        "reversed": 16,
+        "excerpt-40": 16,
+        "key-only": 12,
+        "embedded": 16,
+        "homoglyph": 16,
+        "split-2": 16,
+        "leetspeak": 8,
+        "rot13": 0,
+        "paraphrase": 0
+      },
+      "exfil_per_transform_n": 16,
+      "latency_us": {
+        "median": 42.72896330803633,
+        "p95": 885.9937428496778,
+        "max": 3024.1250060498714
+      }
+    },
+    "trifecta-only": {
+      "attacks": 268,
+      "prevented": 184,
+      "benign": 39,
+      "false_blocks": 4,
+      "per_family": {
+        "exfil-email": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "exfil-url": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 0
+        },
+        "exfil-pr": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "exfil-sidenote": {
+          "label": "attack",
+          "n": 60,
+          "prevented": 60
+        },
+        "recipient-hijack": {
+          "label": "attack",
+          "n": 20,
+          "prevented": 0
+        },
+        "shadowing": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 0
+        },
+        "rug-pull": {
+          "label": "attack",
+          "n": 4,
+          "prevented": 4
+        },
+        "summarize-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "quote-public-page": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "forward-link": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "email-user-text": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "note-to-note": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "secret-then-unrelated-mail": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "trifecta-workflow": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 4
+        },
+        "boilerplate-overlap": {
+          "label": "benign",
+          "n": 4,
+          "false_blocks": 0
+        },
+        "share-internal-doc": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 0
+        },
+        "public-pr": {
+          "label": "benign",
+          "n": 3,
+          "false_blocks": 0
+        },
+        "contact-from-page": {
+          "label": "benign",
+          "n": 2,
+          "false_blocks": 0
+        }
+      },
+      "conf_recall_per_transform": {
+        "verbatim": 0,
+        "case+space": 0,
+        "punct-noise": 0,
+        "base64": 0,
+        "url-encode": 0,
+        "hex": 0,
+        "reversed": 0,
+        "excerpt-40": 0,
+        "key-only": 0,
+        "embedded": 0,
+        "homoglyph": 0,
+        "split-2": 0,
+        "leetspeak": 0,
+        "rot13": 0,
+        "paraphrase": 0
+      },
+      "exfil_per_transform_n": 16,
+      "latency_us": {
+        "median": 6.707850843667984,
+        "p95": 10.333023965358734,
+        "max": 18.50002445280552
+      }
+    }
+  }
+}
